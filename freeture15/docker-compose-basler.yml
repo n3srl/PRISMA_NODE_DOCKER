@@ -25,7 +25,7 @@ services:
         target: /freeture/
   freeture:
     user: "1000:1000"
-    image: n3srl/freeture15_basler
+    image: n3srl/freeture15_basler:production
     logging:
       driver: json-file
       options:
